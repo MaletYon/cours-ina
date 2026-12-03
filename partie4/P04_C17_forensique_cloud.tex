@@ -5,7 +5,7 @@
 % Version  : 1.0 -- Juin 2026
 % ============================================================================
 
-\chapter{Forensique Cloud}
+\chapter{Forensique cloud}
 \label{chap:for-cloud}
 
 \epigraph{%
@@ -60,7 +60,7 @@ ne posent pas~:
 \separateur
 
 % ============================================================================
-\section{Modèles de Service et Disponibilité des Preuves}
+\section{Modèles de service et disponibilité des preuves}
 \label{sec:modeles-cloud}
 % ============================================================================
 
@@ -99,11 +99,11 @@ accéder au compte AWS compromis, soit saisir légalement l'instance.
 \end{boiteRemarque}
 
 % ============================================================================
-\section{Logs Cloud~: ce qui Existe et où le Trouver}
+\section{Logs cloud~: ce qui existe et où le trouver}
 \label{sec:logs-cloud}
 % ============================================================================
 
-\subsection{AWS CloudTrail~: l'audit complet des API}
+\subsection{AWS cloudTrail~: l'audit complet des API}
 
 \termecle{AWS CloudTrail}\index{CloudTrail} enregistre chaque appel API
 effectué sur un compte AWS~: qui a fait quoi, quand, depuis quelle IP.
@@ -181,7 +181,7 @@ rétroactivement effacés si le bucket S3 est protégé
 en écriture unique.}
 \end{boxscenario}
 
-\subsection{Azure Activity Log et Azure AD Sign-In Logs}
+\subsection{Azure Activity log et Azure AD Sign-in logs}
 
 \begin{boxoutils}{Analyse Azure Activity Log et Sign-In}
 \begin{lstlisting}[language=bash_forensique]
@@ -212,7 +212,7 @@ cat /output/azure_signins.json | jq -r \
 \end{lstlisting}
 \end{boxoutils}
 
-\subsection{Google Cloud Logging~: Cloud Audit Logs}
+\subsection{Google cloud logging~: cloud audit logs}
 
 \begin{lstlisting}[language=bash_forensique,
     caption={Google Cloud Audit Logs, analyse forensique}]
@@ -243,7 +243,7 @@ for entry in json.load(sys.stdin):
 \end{lstlisting}
 
 % ============================================================================
-\section{Obtenir des Preuves Auprès des Fournisseurs SaaS}
+\section{Obtenir des preuves auprès des fournisseurs saaS}
 \label{sec:preuve-saas}
 % ============================================================================
 
@@ -344,7 +344,7 @@ admissible en droit américain. En droit camerounais~:
 \end{boxjuris}
 
 % ============================================================================
-\section{Gérer l'Éphéméralité~: Conservation d'Urgence}
+\section{Gérer l'éphéméralité~: conservation d'urgence}
 \label{sec:ephemerality}
 % ============================================================================
 
@@ -429,7 +429,7 @@ une opération enregistrée dans CloudTrail. Documenter obligatoirement~:
 \end{boiteRemarque}
 
 % ============================================================================
-\section{Investigation Multi-Fournisseurs~: Corrélation Cloud}
+\section{Investigation multi-fournisseurs~: corrélation cloud}
 \label{sec:correlation-cloud}
 % ============================================================================
 
@@ -499,7 +499,7 @@ identifiant les échanges KYC aux deux extrémités de la chaîne.
 \end{boxCRO}
 
 % ============================================================================
-\section{Défis Spécifiques~: Chiffrement et Résidualité}
+\section{Défis spécifiques~: chiffrement et résidualité}
 \label{sec:defis-cloud}
 % ============================================================================
 

@@ -5,7 +5,7 @@
 % Version  : 1.0 -- Juin 2026
 % ============================================================================
 
-\chapter{Forensique Mobile, Android et iOS}
+\chapter{Forensique mobile, Android et iOS}
 \label{chap:for-mob}
 
 \epigraph{%
@@ -55,7 +55,7 @@ plus immédiatement utile sur le terrain camerounais.
 \separateur
 
 % ============================================================================
-\section{Architecture de Stockage Android}
+\section{Architecture de stockage Android}
 \label{sec:architecture-android}
 % ============================================================================
 
@@ -126,7 +126,7 @@ Localisation (Google) & \texttt{/data/data/com.google.android.gms/} &
 \begin{center}{\small\itshape Tableau~16.2. Emplacements des données applicatives}\end{center}
 
 % ============================================================================
-\section{Analyse des Bases de Données SQLite}
+\section{Analyse des bases de données SQLite}
 \label{sec:sqlite}
 % ============================================================================
 
@@ -290,7 +290,7 @@ with open('/output/call_log.txt') as f:
 \end{lstlisting}
 
 % ============================================================================
-\section{Géolocalisation et Mobilité}
+\section{Géolocalisation et mobilité}
 \label{sec:geolocalisation}
 % ============================================================================
 
@@ -360,7 +360,7 @@ de deux façons~:
           fournisseurs de services numériques).
 \end{enumerate}
 
-\subsection{Données réseau~: Wi-Fi et antennes GSM}
+\subsection{Données réseau~: Wi-fi et antennes GSM}
 
 \begin{boxoutils}{Artefacts réseau sur Android}
 \begin{lstlisting}[language=bash_forensique]
@@ -407,7 +407,7 @@ nécessite une réquisition judiciaire distincte.
 \end{boxjuris}
 
 % ============================================================================
-\section{Artefacts Mobile Money~: MoMo, Orange Money}
+\section{Artefacts mobile Money~: MoMo, Orange Money}
 \label{sec:mobile-money}
 % ============================================================================
 
@@ -415,7 +415,7 @@ Les fraudes Mobile Money représentent la majorité des affaires numériques
 en Afrique subsaharienne. La forensique mobile appliquée à ces fraudes
 présente des spécificités importantes.
 
-\subsection{Où sont stockées les données Mobile Money}
+\subsection{Où sont stockées les données mobile Money}
 
 \begin{tableaucours}{p{3.5cm}p{4.0cm}p{4.5cm}}{%
     \tableauHeader{Opérateur / Données} &
@@ -499,7 +499,7 @@ les changements de numéro.
 \end{boxPNC}
 
 % ============================================================================
-\section{Forensique iOS~: Spécificités et Limitations}
+\section{Forensique iOS~: spécificités et limitations}
 \label{sec:forensique-ios}
 % ============================================================================
 
@@ -564,7 +564,7 @@ ORDER BY relativePath;
 \end{lstlisting}
 \end{boxoutils}
 
-\subsection{Analyse des bases iOS~: Messages et iCloud}
+\subsection{Analyse des bases iOS~: messages et iCloud}
 
 \begin{boxoutils}{Analyse de sms.db iOS (messages iMessage et SMS)}
 \begin{lstlisting}[language=bash_forensique]
@@ -611,7 +611,7 @@ Pour les messages (iMessage), il faut en plus diviser par~$10^9$
 \end{boiteRemarque}
 
 % ============================================================================
-\section{Autopsy pour la Forensique Mobile}
+\section{Autopsy pour la forensique mobile}
 \label{sec:autopsy-mobile}
 % ============================================================================
 

@@ -5,7 +5,7 @@
 % Version  : 1.0 -- Juin 2026
 % ============================================================================
 
-\chapter{Anti-Forensique et Contremesures}
+\chapter{Anti-forensique et contremesures}
 \label{chap:anti-for}
 
 \epigraph{%
@@ -60,7 +60,7 @@ des systèmes modernes.
 \separateur
 
 % ============================================================================
-\section{Principes Généraux de l'Anti-Forensique}
+\section{Principes généraux de l'anti-forensique}
 \label{sec:principes-anti-for}
 % ============================================================================
 
@@ -127,7 +127,7 @@ moyens de la grande majorité des attaquants, y compris sophistiqués.
 \end{boxCRO}
 
 % ============================================================================
-\section{Anti-Forensique Système~: Détection des Tentatives}
+\section{Anti-forensique système~: détection des tentatives}
 \label{sec:anti-for-systeme}
 % ============================================================================
 
@@ -267,11 +267,11 @@ PECmd.exe -f SDELETE.EXE-XXXXXXXX.pf
 \end{boxoutils}
 
 % ============================================================================
-\section{Anti-Forensique Réseau~: Désactivation et Camouflage}
+\section{Anti-forensique réseau~: désactivation et camouflage}
 \label{sec:anti-for-reseau}
 % ============================================================================
 
-\subsection{Désactivation de logging~: le cas CloudTrail}
+\subsection{Désactivation de logging~: le cas cloudTrail}
 
 Le Chapitre~\ref{chap:for-cloud} a présenté la tentative
 \texttt{StopLogging} dans l'affaire MVOM. Ce mécanisme se généralise~:
@@ -331,7 +331,7 @@ python3 ja3.py capture.pcap
 \end{boxoutils}
 
 % ============================================================================
-\section{Anti-Forensique Mobile et IoT}
+\section{Anti-forensique mobile et IoT}
 \label{sec:anti-for-mobile-iot}
 % ============================================================================
 
@@ -386,7 +386,7 @@ chiffré accessible par un code secret.
 \end{itemize}
 \end{boxalert}
 
-\subsection{Suppression sélective WhatsApp/Telegram}
+\subsection{Suppression sélective WhatsApp/telegram}
 
 \begin{boxoutils}{Détection de suppression de conversations}
 \begin{lstlisting}[language=bash_forensique]
@@ -408,7 +408,7 @@ SELECT _id, timestamp FROM messages ORDER BY _id;
 \end{boxoutils}
 
 % ============================================================================
-\section{Documenter une Tentative d'Anti-Forensique dans le Rapport}
+\section{Documenter une tentative d'anti-forensique dans le rapport}
 \label{sec:documentation-anti-for}
 % ============================================================================
 

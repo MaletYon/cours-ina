@@ -5,7 +5,7 @@
 % Version  : 1.0 -- Juin 2026
 % ============================================================================
 
-\chapter{Forensique Système Avancée}
+\chapter{Forensique système Avancée}
 \label{chap:for-sys}
 
 \epigraph{%
@@ -53,7 +53,7 @@ non plus ``comment obtenir des données sans les altérer'', mais
 \separateur
 
 % ============================================================================
-\section{Le Principe de Locard Appliqué au Système}
+\section{Le principe de Locard appliqué au système}
 \label{sec:locard-systeme}
 % ============================================================================
 
@@ -125,7 +125,7 @@ la convergence (ou la divergence, qui est elle-même une information).
 \end{boxCRO}
 
 % ============================================================================
-\section{Artefacts Windows~: Registre et Exécution de Programmes}
+\section{Artefacts Windows~: registre et exécution de programmes}
 \label{sec:artefacts-windows}
 % ============================================================================
 
@@ -156,7 +156,7 @@ applications. Cinq ruches sont systématiquement analysées en forensique~:
 \vspace{-0.8em}
 \begin{center}{\small\itshape Tableau~14.2. Ruches de registre essentielles}\end{center}
 
-\subsection{Extraction et analyse avec RegRipper}
+\subsection{Extraction et analyse avec regRipper}
 
 \begin{boxoutils}{RegRipper, extraction des ruches de registre}
 \begin{lstlisting}[language=bash_forensique]
@@ -247,11 +247,11 @@ et Volatility), et la liste des fichiers accédés y compris
 \end{boxoutils}
 
 % ============================================================================
-\section{Le Système de Fichiers NTFS~: \texttt{\$MFT} et \texttt{\$UsnJrnl}}
+\section{Le système de fichiers NTFS~: \texttt{\$MFT} et \texttt{\$usnJrnl}}
 \label{sec:ntfs}
 % ============================================================================
 
-\subsection{La Master File Table}
+\subsection{La master File table}
 
 La \termecle{\$MFT}\index{\$MFT} (\textit{Master File Table}) est la
 structure centrale de NTFS~: chaque fichier et répertoire y possède une
@@ -428,7 +428,7 @@ dd if=/mnt/evidence/dev/sdb1 bs=4096 skip=0 | \
 \end{boxoutils}
 
 % ============================================================================
-\section{Reconstruction de Timeline Forensique}
+\section{Reconstruction de timeline forensique}
 \label{sec:timeline}
 % ============================================================================
 
@@ -502,7 +502,7 @@ Prefetch et UserAssist.''
 \end{boxscenario}
 
 % ============================================================================
-\section{Synthèse~: Méthodologie d'Analyse Système}
+\section{Synthèse~: méthodologie d'analyse système}
 \label{sec:synthese-for-sys}
 % ============================================================================
 

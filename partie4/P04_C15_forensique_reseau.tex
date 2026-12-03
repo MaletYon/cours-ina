@@ -5,7 +5,7 @@
 % Version  : 1.0 -- Juin 2026
 % ============================================================================
 
-\chapter{Forensique Réseau Opérationnelle}
+\chapter{Forensique réseau opérationnelle}
 \label{chap:for-res}
 
 \epigraph{%
@@ -52,7 +52,7 @@ l'activité réseau quand on n'a pas de capture (mais des logs).
 \separateur
 
 % ============================================================================
-\section{Positionnement de la Sonde~: ce qu'on Voit et ce qu'on Rate}
+\section{Positionnement de la sonde~: ce qu'on voit et ce qu'on rate}
 \label{sec:positionnement-sonde}
 % ============================================================================
 
@@ -120,11 +120,11 @@ et des artefacts dans la capture elle-même.
 \end{boiteRemarque}
 
 % ============================================================================
-\section{Analyse Approfondie des Flux TCP}
+\section{Analyse approfondie des flux TCP}
 \label{sec:analyse-flux}
 % ============================================================================
 
-\subsection{Suivre un flux complet~: Follow TCP Stream}
+\subsection{Suivre un flux complet~: follow TCP stream}
 
 La fonction \textit{Follow TCP Stream} de Wireshark reconstitue la
 session complète d'un échange TCP en réassemblant les segments dans
@@ -180,7 +180,7 @@ Entropie du contenu & Faible (texte/HTML) & Haute (binaire, chiffré)~:
 \begin{center}{\small\itshape Tableau~15.2. Métriques d'anomalie réseau}\end{center}
 
 % ============================================================================
-\section{Détection d'Exfiltration de Données}
+\section{Détection d'exfiltration de données}
 \label{sec:exfiltration}
 % ============================================================================
 
@@ -293,7 +293,7 @@ awk 'NR>1{printf "%.0f\n", $1-prev} {prev=$1}' \
 \end{lstlisting}
 
 % ============================================================================
-\section{Reconstruction de Sessions Applicatives}
+\section{Reconstruction de sessions applicatives}
 \label{sec:reconstruction-sessions}
 % ============================================================================
 
@@ -381,7 +381,7 @@ tshark -r capture.pcap --export-objects "ftp-data,/output/ftp_objects/"
 \end{lstlisting}
 
 % ============================================================================
-\section{Analyse des Logs sans Capture Complète}
+\section{Analyse des logs sans capture complète}
 \label{sec:analyse-logs}
 % ============================================================================
 
@@ -479,7 +479,7 @@ grep "QUERY" /var/log/named/query.log | \
 \end{lstlisting}
 
 % ============================================================================
-\section{Corrélation Temporelle Multi-Sources}
+\section{Corrélation temporelle multi-sources}
 \label{sec:correlation-temporelle}
 % ============================================================================
 
